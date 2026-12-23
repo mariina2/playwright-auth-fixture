@@ -1,0 +1,22 @@
+{
+  "name": "playwright-auth-fixture",
+  "version": "0.1.0",
+  "description": "Deterministic Playwright auth fixture: reuse storageState without flaky logins.",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "playwright test"
+  },
+  "peerDependencies": {
+    "@playwright/test": ">=1.40.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "typescript": "^5.6.0"
+  }
+}
